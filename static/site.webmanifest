@@ -1,6 +1,6 @@
 {
-  "name": "FastAPI Blog",
-  "short_name": "FastAPI Blog",
+  "name": "FastAPI Web Media",
+  "short_name": "FastAPI Web Media",
   "description": "FastAPI Tutorial",
   "start_url": "/",
   "display": "standalone",
